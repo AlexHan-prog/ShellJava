@@ -4,7 +4,7 @@ public class Main {
     public static void main(String[] args) throws Exception {
         Scanner sc = new Scanner(System.in);
         while (true) {
-            System.out.print("$ ");
+            System.out.printkn("$ ");
             String command = sc.nextLine();
             System.out.printf("%s: command not found", command);
         }
