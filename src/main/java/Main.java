@@ -4,9 +4,9 @@ public class Main {
     public static void main(String[] args) throws Exception {
         Scanner sc = new Scanner(System.in);
         while (true) {
-            System.out.println("$ ");
+            System.out.print("$ ");
             String command = sc.nextLine();
-            System.out.printf("%s: command not found", command);
+            System.out.printf("%s: command not found %n", command);
         }
 
     }
